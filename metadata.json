@@ -1,0 +1,6 @@
+{
+  "name": "AccessID Studio",
+  "description": "Microsoft Access-style ID card database and print report studio featuring Single ID Card, Multiple ID Cards per Page, and Visitor ID Card with Name Title reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
